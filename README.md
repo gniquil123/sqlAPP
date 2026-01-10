@@ -13,7 +13,8 @@
 
 ## 界面截图
 
-*(在此处添加截图)*
+<img width="606" height="1314" alt="图片" src="https://github.com/user-attachments/assets/b9a19f86-d1a3-4f6f-bcf4-6143c6d13bcf" />
+
 
 ## 技术栈
 
