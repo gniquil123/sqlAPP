@@ -1,0 +1,32 @@
+R_DEF: Internal format may change without notice
+local
+color black
+color purple_200
+color purple_500
+color purple_700
+color sql_comment
+color sql_function
+color sql_identifier
+color sql_keyword
+color sql_string
+color teal_200
+color teal_700
+color white
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+string encoding_ansi
+string encoding_utf8
+string encoding_utf8_bom
+string format_sql
+string open_file
+string redo
+string save_as
+string save_file
+string select_encoding
+string undo
+style Theme.SQLApp
+style Theme.SQLApp.NoActionBar.FullScreen
+xml backup_rules
+xml data_extraction_rules
+xml file_paths

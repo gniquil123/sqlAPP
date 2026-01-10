@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "com.sqlapp-merged_res-4:/xml_data_extraction_rules.xml.flat",
+        "source": "com.sqlapp-main-5:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.sqlapp-merged_res-4:/xml_backup_rules.xml.flat",
+        "source": "com.sqlapp-main-5:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.sqlapp-merged_res-4:/xml_file_paths.xml.flat",
+        "source": "com.sqlapp-main-5:/xml/file_paths.xml"
+    },
+    {
+        "merged": "com.sqlapp-merged_res-4:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.sqlapp-main-5:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.sqlapp-merged_res-4:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.sqlapp-main-5:/mipmap-xxxhdpi/ic_launcher.png"
+    }
+]

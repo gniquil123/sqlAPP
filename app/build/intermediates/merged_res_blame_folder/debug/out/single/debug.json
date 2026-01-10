@@ -1,0 +1,30 @@
+[
+    {
+        "merged": "D:\\Program\\gradlerepo\\daemon\\9.0-milestone-1\\com.sqlapp-merged_res-4:\\xml_data_extraction_rules.xml.flat",
+        "source": "D:\\Program\\gradlerepo\\daemon\\9.0-milestone-1\\com.sqlapp-main-6:\\xml\\data_extraction_rules.xml"
+    },
+    {
+        "merged": "D:\\Program\\gradlerepo\\daemon\\9.0-milestone-1\\com.sqlapp-merged_res-4:\\xml_file_paths.xml.flat",
+        "source": "D:\\Program\\gradlerepo\\daemon\\9.0-milestone-1\\com.sqlapp-main-6:\\xml\\file_paths.xml"
+    },
+    {
+        "merged": "D:\\Program\\gradlerepo\\daemon\\9.0-milestone-1\\com.sqlapp-merged_res-4:\\mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "D:\\Program\\gradlerepo\\daemon\\9.0-milestone-1\\com.sqlapp-main-6:\\mipmap-xxxhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "com.sqlapp-merged_res-4:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.sqlapp-main-6:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.sqlapp-merged_res-4:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.sqlapp-main-6:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "D:\\Program\\gradlerepo\\daemon\\9.0-milestone-1\\com.sqlapp-merged_res-4:\\mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "D:\\Program\\gradlerepo\\daemon\\9.0-milestone-1\\com.sqlapp-main-6:\\mipmap-xxxhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "D:\\Program\\gradlerepo\\daemon\\9.0-milestone-1\\com.sqlapp-merged_res-4:\\xml_backup_rules.xml.flat",
+        "source": "D:\\Program\\gradlerepo\\daemon\\9.0-milestone-1\\com.sqlapp-main-6:\\xml\\backup_rules.xml"
+    }
+]

@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">SQL Editor</string>
+    <string name="open_file">Open</string>
+    <string name="save_file">Save</string>
+    <string name="save_as">Save As</string>
+    <string name="format_sql">Format</string>
+    <string name="undo">Undo</string>
+    <string name="redo">Redo</string>
+    <string name="select_encoding">Select Encoding</string>
+    <string name="encoding_ansi">ANSI</string>
+    <string name="encoding_utf8">UTF-8</string>
+    <string name="encoding_utf8_bom">UTF-8 BOM</string>
+</resources>

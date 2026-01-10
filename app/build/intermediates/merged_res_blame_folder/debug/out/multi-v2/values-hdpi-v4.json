@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.sqlapp-mergeDebugResources-2:/values-hdpi-v4/values-hdpi-v4.xml",
+            "map": [
+                {
+                    "source": "D:\\Program\\gradlerepo\\caches\\9.0-milestone-1\\transforms\\17380dc5cf77fd5df68ec0a9d5e03b28\\transformed\\appcompat-1.6.1\\res\\values-hdpi-v4\\values-hdpi-v4.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "6",
+                        "endColumns": "13",
+                        "endOffsets": "327"
+                    }
+                }
+            ]
+        }
+    ]
+}

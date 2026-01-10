@@ -1,0 +1,16 @@
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- SQL Syntax Highlighting -->
+    <color name="sql_keyword">#FFCF8E6D</color>
+    <color name="sql_string">#FF6A8759</color>
+    <color name="sql_comment">#FF808080</color>
+    <color name="sql_function">#FFB389C5</color>
+    <color name="sql_identifier">#FFA9B7C6</color>
+</resources>
