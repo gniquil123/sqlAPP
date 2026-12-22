@@ -31,4 +31,4 @@
 
 ## 开源协议
 
-本项目采用 MIT 协议开源 - 详情请参阅 [LICENSE](LICENSE) 文件。
+本项目采用 MITNC-1.0（MIT + NO CLAUDE）协议开源 - 详情请参阅 [LICENSE](LICENSE) 文件。
